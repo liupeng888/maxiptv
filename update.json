@@ -1,18 +1,12 @@
 {
-  "versionCode": 1026,
-  "versionName": "2.7.682",
+  "versionCode": 1027,
+  "versionName": "2.7.683",
   "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.682.apk",
-  "apkUrls": [
-    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.682.apk",
-    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.682.apk",
-    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.682.apk",
-    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.682.apk",
-    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.682.apk"
-  ],
+  "apkUrls": ["https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.682.apk","https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.682.apk","https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.682.apk"],
   "md5": "15323964c004ea4026df18b23c485159",
   "size": 14854562,
-  "notes": "更新改为自主选择：开机提示新版本，可点「立即更新」或「以后再说」，不再强制",
+  "notes": "新版本提示框测试",
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-25T16:54:39"
+  "publishedAt": "2026-12-25T17:00:00"
 }
