@@ -1,14 +1,17 @@
 {
-  "versionCode": 1021,
-  "versionName": "2.7.677",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.677.apk",
+  "versionCode": 1022,
+  "versionName": "2.7.678",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.678.apk",
   "apkUrls": [
-    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.677.apk",
-    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.677.apk"
+    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.678.apk",
+    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.678.apk",
+    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.678.apk",
+    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.678.apk"
   ],
-  "md5": "0d58b93a478ae750f999dee4e4437cc2",
-  "size": 14853247,
-  "notes": "公网远程更新正式版：jsDelivr 加速 + 多镜像切换 + 断点续传 + MD5 校验 + 未知来源授权引导",
+  "md5": "be180be0fc30795779f1a2170d8a283b",
+  "size": 14853276,
+  "notes": "公网远程更新正式版 2.7.678：清单地址自动多镜像切换（gcore/fastly/cdn/testingcf）+ 安装包下载多镜像切换 + 断点续传 + MD5 校验 + 未知来源授权引导",
   "force": false,
-  "minVersionCode": 0
+  "minVersionCode": 0,
+  "publishedAt": "2026-12-25T16:02:19"
 }
