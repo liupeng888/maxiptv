@@ -1,18 +1,18 @@
 {
-  "versionCode": 1023,
-  "versionName": "2.7.679",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.679.apk",
+  "versionCode": 1024,
+  "versionName": "2.7.680",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.680.apk",
   "apkUrls": [
-    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.679.apk",
-    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.679.apk",
-    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.679.apk",
-    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.679.apk",
-    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.679.apk"
+    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.680.apk",
+    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.680.apk",
+    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.680.apk",
+    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.680.apk",
+    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.680.apk"
   ],
-  "md5": "7d38b7bc4d30cef655681a3fa6ce983f",
-  "size": 14853786,
-  "notes": "公网远程更新 2.7.679：清单走 GitHub Pages 主源 + jsDelivr 多镜像并发比对取最新；安装包 5 镜像自动切换 + 断点续传 + MD5 校验 + 未知来源授权引导",
-  "force": false,
+  "md5": "f156bc4436c90e8732b8f46ad33549bd",
+  "size": 14855132,
+  "notes": "新增强制更新：发行方可标记必须更新，旧版用户启动即弹不可取消提示，点立即更新自动下载安装",
+  "force": true,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-25T16:22:51"
+  "publishedAt": "2026-12-25T16:41:12"
 }
