@@ -1,12 +1,18 @@
 {
-  "versionCode": 1026,
-  "versionName": "2.7.682",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.682.apk",
-  "apkUrls": ["https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.682.apk","https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.682.apk","https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.682.apk","https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.682.apk","https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.682.apk"],
-  "md5": "15323964c004ea4026df18b23c485159",
-  "size": 14854562,
-  "notes": "更新改为自主选择：开机发现新版本会弹提示框，可点「立即更新」或「以后再说」，不再强制",
+  "versionCode": 1027,
+  "versionName": "2.7.683",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.683.apk",
+  "apkUrls": [
+    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.683.apk",
+    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.683.apk",
+    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.683.apk",
+    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.683.apk",
+    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.683.apk"
+  ],
+  "md5": "b5103991900ee5a0af96108e4fadd811",
+  "size": 14969819,
+  "notes": "补 SCTV3/SCTV4/北京4K/北京纪实科教/北京淘电影 官方台标并打包进内置，任何列表下台标一致",
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-25T17:05:00"
+  "publishedAt": "2026-12-25T17:11:48"
 }
