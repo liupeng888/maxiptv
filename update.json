@@ -1,0 +1,14 @@
+{
+  "versionCode": 1020,
+  "versionName": "2.7.676",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.676.apk",
+  "apkUrls": [
+    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.676.apk",
+    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.676.apk"
+  ],
+  "md5": "5ba8b537366ce95baf12e147b9bde8c0",
+  "size": 14853161,
+  "notes": "公网远程更新：多镜像切换 / 断点续传 / MD5 校验 / 未知来源授权引导",
+  "force": false,
+  "minVersionCode": 0
+}
