@@ -1,18 +1,18 @@
 {
-  "versionCode": 1027,
-  "versionName": "2.7.683",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.683.apk",
+  "versionCode": 1038,
+  "versionName": "2.7.694",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.694.apk",
   "apkUrls": [
-    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.683.apk",
-    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.683.apk",
-    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.683.apk",
-    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.683.apk",
-    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.683.apk"
+    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.694.apk",
+    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.694.apk",
+    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.694.apk",
+    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.694.apk",
+    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.694.apk"
   ],
-  "md5": "b5103991900ee5a0af96108e4fadd811",
-  "size": 14969819,
-  "notes": "补 SCTV3/SCTV4/北京4K/北京纪实科教/北京淘电影 官方台标并打包进内置，任何列表下台标一致",
+  "md5": "3c195a8c5c94d8f5e6dd8c71dba15e42",
+  "size": 14972541,
+  "notes": "修复天映频道录制文件头缺 SPS/PPS：录制文件开头即为关键帧+参数集，剪辑软件不再出现「合不上／前半部分异常」，起播与拖动正常",
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-25T17:11:48"
+  "publishedAt": "2026-12-25T19:58:27"
 }
