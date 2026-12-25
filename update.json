@@ -1,18 +1,18 @@
 {
-  "versionCode": 1038,
-  "versionName": "2.7.694",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.694.apk",
+  "versionCode": 1041,
+  "versionName": "2.7.697",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.697.apk",
   "apkUrls": [
-    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.694.apk",
-    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.694.apk",
-    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.694.apk",
-    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.694.apk",
-    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.694.apk"
+    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.697.apk",
+    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.697.apk",
+    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.697.apk",
+    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.697.apk",
+    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.697.apk"
   ],
-  "md5": "3c195a8c5c94d8f5e6dd8c71dba15e42",
-  "size": 14972541,
-  "notes": "修复天映频道录制文件头缺 SPS/PPS：录制文件开头即为关键帧+参数集，剪辑软件不再出现「合不上／前半部分异常」，起播与拖动正常",
+  "md5": "5c3f66f69f955964f5f705d33476b8d1",
+  "size": 14972676,
+  "notes": "录制时序重构：点开始立即落盘（3 秒内即有文件写入），点停止立即停写并掐断在途连接（文件不再继续变大），文件头自动回填画面参数集（剪辑软件可正常打开），并阻止系统重投旧指令导致的\"停了又自己录\"",
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-25T19:58:27"
+  "publishedAt": "2026-12-25T20:31:09"
 }
