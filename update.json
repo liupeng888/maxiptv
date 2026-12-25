@@ -1,18 +1,18 @@
 {
-  "versionCode": 1042,
-  "versionName": "2.7.698",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.698.apk",
+  "versionCode": 1044,
+  "versionName": "2.7.700",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.700.apk",
   "apkUrls": [
-    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.698.apk",
-    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.698.apk",
-    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.698.apk",
-    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.698.apk",
-    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.698.apk"
+    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.700.apk",
+    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.700.apk",
+    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.700.apk",
+    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.700.apk",
+    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.700.apk"
   ],
-  "md5": "11a57c3a737be580d62af4d8c027be3d",
-  "size": 14974040,
-  "notes": "直播播放页左右滑动=快退/快进（右滑越过往返点即回到直播），滑动时实时显示快退/快进时间，松手才定位不卡画面",
+  "md5": "754a792bac907f9ad87d1d3ca9fd1c03",
+  "size": 14972810,
+  "notes": "2.7.700：无效(404)链接不再进播放列表；直播取消快进/快退（滑动与遥控器快进快退键都不再定位）",
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-25T23:02:42"
+  "publishedAt": "2026-12-25T23:20:37"
 }
