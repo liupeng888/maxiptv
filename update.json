@@ -1,18 +1,18 @@
 {
-  "versionCode": 1024,
-  "versionName": "2.7.680",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.680.apk",
+  "versionCode": 1025,
+  "versionName": "2.7.681",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.681.apk",
   "apkUrls": [
-    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.680.apk",
-    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.680.apk",
-    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.680.apk",
-    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.680.apk",
-    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.680.apk"
+    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.681.apk",
+    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.681.apk",
+    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.681.apk",
+    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.681.apk",
+    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.681.apk"
   ],
-  "md5": "f156bc4436c90e8732b8f46ad33549bd",
-  "size": 14855132,
-  "notes": "新增强制更新：发行方可标记必须更新，旧版用户启动即弹不可取消提示，点立即更新自动下载安装",
+  "md5": "70e54e6758ea941d83ee2395793e70c3",
+  "size": 14855134,
+  "notes": "强制更新验证版：旧版本必须更新后才能使用",
   "force": true,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-25T16:41:12"
+  "publishedAt": "2026-12-25T16:46:47"
 }
