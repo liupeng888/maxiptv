@@ -1,18 +1,18 @@
 {
-  "versionCode": 1041,
-  "versionName": "2.7.697",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.697.apk",
+  "versionCode": 1042,
+  "versionName": "2.7.698",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.698.apk",
   "apkUrls": [
-    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.697.apk",
-    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.697.apk",
-    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.697.apk",
-    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.697.apk",
-    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.697.apk"
+    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.698.apk",
+    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.698.apk",
+    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.698.apk",
+    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.698.apk",
+    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.698.apk"
   ],
-  "md5": "5c3f66f69f955964f5f705d33476b8d1",
-  "size": 14972676,
-  "notes": "录制时序重构：点开始立即落盘（3 秒内即有文件写入），点停止立即停写并掐断在途连接（文件不再继续变大），文件头自动回填画面参数集（剪辑软件可正常打开），并阻止系统重投旧指令导致的\"停了又自己录\"",
+  "md5": "11a57c3a737be580d62af4d8c027be3d",
+  "size": 14974040,
+  "notes": "直播播放页左右滑动=快退/快进（右滑越过往返点即回到直播），滑动时实时显示快退/快进时间，松手才定位不卡画面",
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-25T20:31:09"
+  "publishedAt": "2026-12-25T23:02:42"
 }
