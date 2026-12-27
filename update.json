@@ -1,18 +1,18 @@
 {
-  "versionCode": 1055,
-  "versionName": "2.7.711",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.711.apk",
+  "versionCode": 1058,
+  "versionName": "2.7.714",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.714.apk",
   "apkUrls": [
-    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.711.apk",
-    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.711.apk",
-    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.711.apk",
-    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.711.apk",
-    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.711.apk"
+    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.714.apk",
+    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.714.apk",
+    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.714.apk",
+    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.714.apk",
+    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.714.apk"
   ],
-  "md5": "4328085c38191e4e218c125873c54949",
-  "size": 14976658,
-  "notes": "2.7.711：录制三大修复——写盘提速到3.1MB/s、从直播边缘起录不再追历史、去掉文件头错误时间戳（不再误报坏文件）；港台台实测内容时长与墙钟一致",
+  "md5": "2a15965835dd0ec1a151f4fc6ff432d5",
+  "size": 14978066,
+  "notes": "2.7.714：修复切换源弹窗长按OK无反应——长按任意一行直接弹出「重命名/删除这个源/批量删除多个源」；批量删除后每行勾选框、全选/删除选中/退出多选照旧可用。",
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-27T16:49:20"
+  "publishedAt": "2026-12-27T17:31:52"
 }
