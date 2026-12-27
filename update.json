@@ -1,18 +1,18 @@
 {
-  "versionCode": 1058,
-  "versionName": "2.7.714",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.714.apk",
+  "versionCode": 1062,
+  "versionName": "2.7.718",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.718.apk",
   "apkUrls": [
-    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.714.apk",
-    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.714.apk",
-    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.714.apk",
-    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.714.apk",
-    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.714.apk"
+    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.718.apk",
+    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.718.apk",
+    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.718.apk",
+    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.718.apk",
+    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.718.apk"
   ],
-  "md5": "2a15965835dd0ec1a151f4fc6ff432d5",
-  "size": 14978066,
-  "notes": "2.7.714：修复切换源弹窗长按OK无反应——长按任意一行直接弹出「重命名/删除这个源/批量删除多个源」；批量删除后每行勾选框、全选/删除选中/退出多选照旧可用。",
+  "md5": "ab038f59a03d87364d1172e17b2bf540",
+  "size": 14985168,
+  "notes": "2.7.718：录制件回放自动显示DVB字幕；按返回键回到刚播频道；切换播放列表落在第1台",
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-27T17:31:52"
+  "publishedAt": "2026-12-27T21:00:04"
 }
