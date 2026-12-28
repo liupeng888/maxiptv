@@ -1,18 +1,18 @@
 {
-  "versionCode": 1062,
-  "versionName": "2.7.718",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.718.apk",
+  "versionCode": 1072,
+  "versionName": "2.7.729",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.729.apk",
   "apkUrls": [
-    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.718.apk",
-    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.718.apk",
-    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.718.apk",
-    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.718.apk",
-    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.718.apk"
+    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.729.apk",
+    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.729.apk",
+    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.729.apk",
+    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.729.apk",
+    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.729.apk"
   ],
-  "md5": "ab038f59a03d87364d1172e17b2bf540",
-  "size": 14985168,
-  "notes": "2.7.718：录制件回放自动显示DVB字幕；按返回键回到刚播频道；切换播放列表落在第1台",
+  "md5": "59407feb25cfddc4b5e96830ef9e6bb1",
+  "size": 15729450,
+  "notes": "4K 起播门槛提高(2000/3000ms)+4K直播缓冲储备加厚到10秒；Connection: close 修复重连空转；音频断点自愈flush；停用后台测画质；补齐央视付费/剧场/教育等20+官方透明台标并内置 assets。",
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-27T21:00:04"
+  "publishedAt": "2026-12-28T21:06:43"
 }
