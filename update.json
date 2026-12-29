@@ -1,18 +1,18 @@
 {
-  "versionCode": 1088,
-  "versionName": "2.7.745",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.745.apk",
+  "versionCode": 1091,
+  "versionName": "2.7.748",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.748.apk",
   "apkUrls": [
-    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.745.apk",
-    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.745.apk",
-    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.745.apk",
-    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.745.apk",
-    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.745.apk"
+    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.748.apk",
+    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.748.apk",
+    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.748.apk",
+    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.748.apk",
+    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.748.apk"
   ],
-  "md5": "c7882f4f9ca34037d34f7ed754f84c61",
-  "size": 15733217,
-  "notes": "2.7.745：修「播4K时APP超级卡、遥控器按不动」——亮度探针从60ms一次降到300ms且4K台/已出画后自动降频；刷新率切换的sysfs写和su进程全部移出主线程；僵死自愈提前到2秒",
+  "md5": "65ae5ace7b709ae4eb4ce796fdaac11e",
+  "size": 15733561,
+  "notes": "2.7.748：修「播4K时APP卡死、遥控器没反应」——实测冷启动EPG全量拉取把4个核吃掉2.7核(271% CPU)，期间列表页89%掉帧、按键全丢。现改为EPG解析并发5→2、线程降到最低优先级、播放时整条EPG链路原地让路、入库改分批提交（原来一个事务4万条把数据库写锁占几十秒）",
   "force": false,
   "minVersionCode": 1000,
-  "publishedAt": "2026-12-29T16:15:07"
+  "publishedAt": "2026-12-29T16:49:15"
 }
