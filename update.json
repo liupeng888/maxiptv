@@ -1,18 +1,18 @@
 {
-  "versionCode": 1078,
-  "versionName": "2.7.735",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.735.apk",
+  "versionCode": 1079,
+  "versionName": "2.7.736",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.736.apk",
   "apkUrls": [
-    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.735.apk",
-    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.735.apk",
-    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.735.apk",
-    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.735.apk",
-    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.735.apk"
+    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.736.apk",
+    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.736.apk",
+    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.736.apk",
+    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.736.apk",
+    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.736.apk"
   ],
-  "md5": "f8997a0ca2496e912ead3420b498a950",
-  "size": 15731827,
-  "notes": "4K 卡顿修复：4K 台改走异步解码队列，实测 455/458/462/466 稳定 48-50fps、不再十几秒冻住几秒",
+  "md5": "73fcbf6a947ac122c0a8086757791b45",
+  "size": 15732006,
+  "notes": "4K 换台卡顿修复：4K 换 4K 先释放解码器再重建，禁用解码器复用；实测 455→466 换台后稳 47-49fps 不再掉到 31fps",
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-29T13:26:02"
+  "publishedAt": "2026-12-29T13:49:46"
 }
