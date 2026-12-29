@@ -1,18 +1,18 @@
 {
-  "versionCode": 1087,
-  "versionName": "2.7.744",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.744.apk",
+  "versionCode": 1088,
+  "versionName": "2.7.745",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.745.apk",
   "apkUrls": [
-    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.744.apk",
-    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.744.apk",
-    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.744.apk",
-    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.744.apk",
-    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.744.apk"
+    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.745.apk",
+    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.745.apk",
+    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.745.apk",
+    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.745.apk",
+    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.745.apk"
   ],
-  "md5": "8fb4f0d528251c4957aade32374f64fe",
-  "size": 15733009,
-  "notes": "2.7.744：江苏/浙江等会间歇僵死的4K台——自愈改快改狠（冻结2秒即原地重连、冷却8秒、不限次数），并把卡顿压到2秒内",
+  "md5": "c7882f4f9ca34037d34f7ed754f84c61",
+  "size": 15733217,
+  "notes": "2.7.745：修「播4K时APP超级卡、遥控器按不动」——亮度探针从60ms一次降到300ms且4K台/已出画后自动降频；刷新率切换的sysfs写和su进程全部移出主线程；僵死自愈提前到2秒",
   "force": false,
   "minVersionCode": 1000,
-  "publishedAt": "2026-12-29T15:33:24"
+  "publishedAt": "2026-12-29T16:15:07"
 }
