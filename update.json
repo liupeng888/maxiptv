@@ -1,18 +1,18 @@
 {
-  "versionCode": 1086,
-  "versionName": "2.7.743",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.743.apk",
+  "versionCode": 1087,
+  "versionName": "2.7.744",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.744.apk",
   "apkUrls": [
-    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.743.apk",
-    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.743.apk",
-    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.743.apk",
-    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.743.apk",
-    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.743.apk"
+    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.744.apk",
+    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.744.apk",
+    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.744.apk",
+    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.744.apk",
+    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.744.apk"
   ],
-  "md5": "1510cbf2fe61190a9a7b7bfe33de2111",
-  "size": 15732963,
-  "notes": "2.7.743：4K流畅度再修一轮——按视频帧率把盒子输出锁到1080p50hz（不再来回切60Hz）、4K换台释放解码器、4K异步解码队列；新增实时到达速率监控",
+  "md5": "8fb4f0d528251c4957aade32374f64fe",
+  "size": 15733009,
+  "notes": "2.7.744：江苏/浙江等会间歇僵死的4K台——自愈改快改狠（冻结2秒即原地重连、冷却8秒、不限次数），并把卡顿压到2秒内",
   "force": false,
   "minVersionCode": 1000,
-  "publishedAt": "2026-12-29T14:34:57"
+  "publishedAt": "2026-12-29T15:33:24"
 }
