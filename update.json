@@ -1,18 +1,18 @@
 {
-  "versionCode": 1091,
-  "versionName": "2.7.748",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.748.apk",
+  "versionCode": 1092,
+  "versionName": "2.7.749",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.749.apk",
   "apkUrls": [
-    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.748.apk",
-    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.748.apk",
-    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.748.apk",
-    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.748.apk",
-    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.748.apk"
+    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.749.apk",
+    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.749.apk",
+    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.749.apk",
+    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.749.apk",
+    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.749.apk"
   ],
-  "md5": "65ae5ace7b709ae4eb4ce796fdaac11e",
-  "size": 15733561,
-  "notes": "2.7.748：修「播4K时APP卡死、遥控器没反应」——实测冷启动EPG全量拉取把4个核吃掉2.7核(271% CPU)，期间列表页89%掉帧、按键全丢。现改为EPG解析并发5→2、线程降到最低优先级、播放时整条EPG链路原地让路、入库改分批提交（原来一个事务4万条把数据库写锁占几十秒）",
+  "md5": "93ee70878888b263e3524661f3275299",
+  "size": 15733743,
+  "notes": "2.7.749: 4K/UHD playback no longer touches HDMI output mode (fix box hang); EPG sources single-threaded with memory gate",
   "force": false,
-  "minVersionCode": 1000,
-  "publishedAt": "2026-12-29T16:49:15"
+  "minVersionCode": 0,
+  "publishedAt": "2026-12-29T20:51:29"
 }
