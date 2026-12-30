@@ -1,18 +1,18 @@
 {
-  "versionCode": 1094,
-  "versionName": "2.7.751",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.751.apk",
+  "versionCode": 1095,
+  "versionName": "2.7.752",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.752.apk",
   "apkUrls": [
-    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.751.apk",
-    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.751.apk",
-    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.751.apk",
-    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.751.apk",
-    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.751.apk"
+    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.752.apk",
+    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.752.apk",
+    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.752.apk",
+    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.752.apk",
+    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.752.apk"
   ],
-  "md5": "0136a8b90daa062e3bc8117778c83398",
-  "size": 15734176,
-  "notes": "2.7.751: d-net EPG (Longhua family, only source) now refreshed lightweight on every launch, not starved behind 40MB sources",
+  "md5": "49ed4eedc14ed72c553d75f17093009e",
+  "size": 15734857,
+  "notes": "v2.7.752: switch playlist / back-to-channel focus / playlists land first channel fixes",
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-30T14:33:15"
+  "publishedAt": "2026-12-30T16:34:19"
 }
