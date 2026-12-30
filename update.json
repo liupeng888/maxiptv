@@ -1,1 +1,18 @@
-{"probe":1}
+{
+  "versionCode": 1097,
+  "versionName": "2.7.754",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.754.apk",
+  "apkUrls": [
+    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.754.apk",
+    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.754.apk",
+    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.754.apk",
+    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.754.apk",
+    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.754.apk"
+  ],
+  "md5": "73198a6cc5215352f95b0a9decea67f9",
+  "size": 15733743,
+  "notes": "fix switcher flash; land first channel after switch; dismiss returns focus to switch button",
+  "force": false,
+  "minVersionCode": 0,
+  "publishedAt": "2026-12-30T17:43:49"
+}
