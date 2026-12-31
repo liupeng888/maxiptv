@@ -1,18 +1,18 @@
 {
-  "versionCode": 1105,
-  "versionName": "2.7.762",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.762.apk",
+  "versionCode": 1106,
+  "versionName": "2.7.763",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.763.apk",
   "apkUrls": [
-    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.762.apk",
-    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.762.apk",
-    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.762.apk",
-    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.762.apk",
-    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.762.apk"
+    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.763.apk",
+    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.763.apk",
+    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.763.apk",
+    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.763.apk",
+    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.763.apk"
   ],
-  "md5": "45095fcee19e886a46feff3616f467b7",
-  "size": 15737881,
-  "notes": "Fix HLS segment URL resolve (root-relative paths) so recording writes real data",
+  "md5": "f6dbd4420f6bde9ff7b11991f10a59c7",
+  "size": 15739375,
+  "notes": "record: label MPEG2-TS/H.264/HEVC + all audio + all subtitle tracks",
   "force": false,
-  "minVersionCode": 1104,
-  "publishedAt": "2026-12-31T11:11:38"
+  "minVersionCode": 0,
+  "publishedAt": "2026-12-31T11:43:10"
 }
