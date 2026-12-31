@@ -1,18 +1,18 @@
 {
-  "versionCode": 1101,
-  "versionName": "2.7.758",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.758.apk",
+  "versionCode": 1102,
+  "versionName": "2.7.759",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.759.apk",
   "apkUrls": [
-    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.758.apk",
-    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.758.apk",
-    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.758.apk",
-    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.758.apk",
-    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.758.apk"
+    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.759.apk",
+    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.759.apk",
+    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.759.apk",
+    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.759.apk",
+    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.759.apk"
   ],
-  "md5": "2f1c1fbd467e652f441033ee76361b2b",
-  "size": 15734886,
-  "notes": "recording: write to USB root on every box, ask ALL_FILES permission first, toast real save path, delete 0-byte leftovers, GB size display",
+  "md5": "e578aed9620787e55eab8f62328f737a",
+  "size": 15735370,
+  "notes": "player channel list: LEFT opens all playlists chooser, RIGHT opens EPG",
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-31T09:49:23"
+  "publishedAt": "2026-12-31T10:07:57"
 }
