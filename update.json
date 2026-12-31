@@ -1,18 +1,18 @@
 {
-  "versionCode": 1106,
-  "versionName": "2.7.763",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.763.apk",
+  "versionCode": 1107,
+  "versionName": "2.7.764",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.764.apk",
   "apkUrls": [
-    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.763.apk",
-    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.763.apk",
-    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.763.apk",
-    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.763.apk",
-    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.763.apk"
+    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.764.apk",
+    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.764.apk",
+    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.764.apk",
+    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.764.apk",
+    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.764.apk"
   ],
-  "md5": "f6dbd4420f6bde9ff7b11991f10a59c7",
-  "size": 15739375,
-  "notes": "record: label MPEG2-TS/H.264/HEVC + all audio + all subtitle tracks",
+  "md5": "cdfd876657e94ef763be65fa91f852cc",
+  "size": 15740287,
+  "notes": "fix: channel overlay up/down keys stuck (focus fell on header arrow)",
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-31T11:43:10"
+  "publishedAt": "2026-12-31T12:54:52"
 }
