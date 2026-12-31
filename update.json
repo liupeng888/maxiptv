@@ -1,18 +1,18 @@
 {
-  "versionCode": 1107,
-  "versionName": "2.7.764",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.764.apk",
+  "versionCode": 1108,
+  "versionName": "2.7.765",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.765.apk",
   "apkUrls": [
-    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.764.apk",
-    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.764.apk",
-    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.764.apk",
-    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.764.apk",
-    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.764.apk"
+    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.765.apk",
+    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.765.apk",
+    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.765.apk",
+    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.765.apk",
+    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.765.apk"
   ],
-  "md5": "cdfd876657e94ef763be65fa91f852cc",
-  "size": 15740287,
-  "notes": "fix: channel overlay up/down keys stuck (focus fell on header arrow)",
+  "md5": "aa4afb9f00f2c8142c9be2f88f093c60",
+  "size": 15740259,
+  "notes": "overlay keys hardening: epg overlay ok/center explicit, epg overlay media keys, keep focus in channel list before passthrough",
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-31T12:54:52"
+  "publishedAt": "2026-12-31T13:05:58"
 }
