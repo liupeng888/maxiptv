@@ -1,18 +1,18 @@
 {
-  "versionCode": 1099,
-  "versionName": "2.7.756",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.756.apk",
+  "versionCode": 1100,
+  "versionName": "2.7.757",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.757.apk",
   "apkUrls": [
-    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.756.apk",
-    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.756.apk",
-    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.756.apk",
-    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.756.apk",
-    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.756.apk"
+    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.757.apk",
+    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.757.apk",
+    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.757.apk",
+    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.757.apk",
+    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.757.apk"
   ],
-  "md5": "5458b609df87fd3e4330a45f54014828",
-  "size": 15734541,
-  "notes": "switcher: remote MENU key also enters rename/multi-select edit",
+  "md5": "fbcad3ad63cbea7dd63f18789b5955bf",
+  "size": 15734718,
+  "notes": "v2.7.757: switcher dialog adds Delete button next to Cancel",
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-31T08:42:18"
+  "publishedAt": "2026-12-31T09:03:34"
 }
