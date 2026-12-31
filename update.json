@@ -1,18 +1,18 @@
 {
-  "versionCode": 1110,
-  "versionName": "2.7.767",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.767.apk",
+  "versionCode": 1111,
+  "versionName": "2.7.768",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.768.apk",
   "apkUrls": [
-    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.767.apk",
-    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.767.apk",
-    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.767.apk",
-    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.767.apk",
-    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.767.apk"
+    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.768.apk",
+    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.768.apk",
+    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.768.apk",
+    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.768.apk",
+    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.768.apk"
   ],
-  "md5": "be021db396cce3fc939b6bfa7934e60b",
-  "size": 15747259,
-  "notes": "EPG zh-only hardcoded for TVB Xinghe / Malaysia channels: built-in en->zh map, no english on screen",
+  "md5": "34d723e29f11559f985ec0f19d92b1b9",
+  "size": 15747207,
+  "notes": "v2.7.768: 4K stability - skip sRGB color override for HEVC/10bit, disable 4K back-buffer, codec queueing switch. 4K playback verified 49fps 0 dropped frames.",
   "force": false,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-31T13:31:21"
+  "publishedAt": "2026-12-31T19:12:31"
 }
