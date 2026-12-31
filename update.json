@@ -1,18 +1,18 @@
 {
-  "versionCode": 1104,
-  "versionName": "2.7.761",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.761.apk",
+  "versionCode": 1105,
+  "versionName": "2.7.762",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.762.apk",
   "apkUrls": [
-    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.761.apk",
-    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.761.apk",
-    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.761.apk",
-    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.761.apk",
-    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.761.apk"
+    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.762.apk",
+    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.762.apk",
+    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.762.apk",
+    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.762.apk",
+    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.762.apk"
   ],
-  "md5": "b4635e80ad410dbcfeec7c28747d9aa0",
-  "size": 15737917,
-  "notes": "Longhua family now has full 7-day EPG (wwwsta DIYP per-day feed)",
+  "md5": "45095fcee19e886a46feff3616f467b7",
+  "size": 15737881,
+  "notes": "Fix HLS segment URL resolve (root-relative paths) so recording writes real data",
   "force": false,
-  "minVersionCode": 1103,
-  "publishedAt": "2026-12-31T10:45:51"
+  "minVersionCode": 1104,
+  "publishedAt": "2026-12-31T11:11:38"
 }
