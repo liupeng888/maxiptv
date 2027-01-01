@@ -1,18 +1,18 @@
 {
-  "versionCode": 1111,
-  "versionName": "2.7.768",
-  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.768.apk",
+  "versionCode": 1120,
+  "versionName": "2.7.777",
+  "apkUrl": "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.777.apk",
   "apkUrls": [
-    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.768.apk",
-    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.768.apk",
-    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.768.apk",
-    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.768.apk",
-    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.768.apk"
+    "https://gcore.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.777.apk",
+    "https://fastly.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.777.apk",
+    "https://cdn.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.777.apk",
+    "https://testingcf.jsdelivr.net/gh/liupeng888/maxiptv@main/MaxIPTV_2.7.777.apk",
+    "https://raw.githubusercontent.com/liupeng888/maxiptv/main/MaxIPTV_2.7.777.apk"
   ],
-  "md5": "34d723e29f11559f985ec0f19d92b1b9",
-  "size": 15747207,
-  "notes": "v2.7.768: 4K stability - skip sRGB color override for HEVC/10bit, disable 4K back-buffer, codec queueing switch. 4K playback verified 49fps 0 dropped frames.",
-  "force": false,
+  "md5": "06db1abe879160d3893caf025ffb4acb",
+  "size": 15752325,
+  "notes": "v2.7.777: EPG fix - HK Meiya uses HK myTV SUPER schedule (368348), TW Meiya uses Taiwan MOD schedule (my_Meiya, 7 days). Channel rename now rebinds EPG instantly. Also 1120 build includes 7-day Taiwan Meiya EPG with retry and no-downgrade guard.",
+  "force": true,
   "minVersionCode": 0,
-  "publishedAt": "2026-12-31T19:12:31"
+  "publishedAt": "2027-01-01T15:36:59"
 }
